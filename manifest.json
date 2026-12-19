@@ -1,11 +1,11 @@
 {
-    "name": "massfreight",
-    "short_name": "massfreight",
+    "name": "Uvigo",
+    "short_name": "Uvigo",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0F172A",
+    "theme_color": "#0F172A",
+    "description": "Ship anything across Massachusetts.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
