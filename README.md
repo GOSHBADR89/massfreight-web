@@ -19,3 +19,7 @@ flutter build web --release --base-href /massfreight-web/ --no-web-resources-cdn
   --dart-define=SUPABASE_URL=https://<ref>.supabase.co \
   --dart-define=SUPABASE_PUBLISHABLE_KEY=<publishable key>
 ```
+
+## Demo (all roles, fake data)
+`/demo/` is the same app built with `--dart-define=DEMO=true --base-href /massfreight-web/demo/`:
+no sign-in, no backend, every screen of every role (customer, carrier, driver) on seeded data.
