@@ -35042,7 +35042,7 @@ aqs(a,b){return A.bVU(a,b)},
 bVU(a,b){var s=0,r=A.t(t.H),q=1,p=[],o,n,m,l
 var $async$aqs=A.n(function(c,d){if(c===1){p.push(d)
 s=q}for(;;)switch(s){case 0:m=a.aI($.py(),t.y9)
-m=m===B.iJ?"https://goshbadr89.github.io/massfreight-web/driver/":"https://goshbadr89.github.io/massfreight-web/"
+m=m===B.iJ?"https://uvigo.one/driver/":"https://uvigo.one/app/"
 o=A.cg(m,0,null)
 q=3
 s=6

@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "TEAMID1234.one.uvigo.app.driver"
+        ],
+        "components": [
+          {
+            "/": "/join/*",
+            "comment": "Driver invite links open the app's join screen"
+          }
+        ]
+      }
+    ]
+  }
+}

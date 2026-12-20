@@ -34701,7 +34701,7 @@ ap_(a,b){return A.bPu(a,b)},
 bPu(a,b){var s=0,r=A.v(t.H),q=1,p=[],o,n,m,l
 var $async$ap_=A.q(function(c,d){if(c===1){p.push(d)
 s=q}for(;;)switch(s){case 0:m=a.aH($.p1(),t.y9)
-m=m===B.hl?"https://goshbadr89.github.io/massfreight-web/driver/":"https://goshbadr89.github.io/massfreight-web/"
+m=m===B.hl?"https://uvigo.one/driver/":"https://uvigo.one/app/"
 o=A.cL(m,0,null)
 q=3
 s=6

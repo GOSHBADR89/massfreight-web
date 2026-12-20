@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Uvigo</title>
+<meta name="description" content="Uvigo">
+<meta name="theme-color" content="#0F172A">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="">Uvigo</a>
+<nav class="nav" aria-label="Main"><a class="btn btn-primary btn-sm" href="/app/">Get a price</a></nav>
+</div></header>
+<main class="doc">
+
+<div id="join" hidden>
+<h1>Join your carrier on Uvigo Driver</h1>
+<p>Your invite code:</p>
+<p class="code" id="code"></p>
+<p>Open <b>Uvigo Driver</b> and enter this code on the join screen. If you don’t have the app yet, use the web version:</p>
+<p><a class="btn btn-primary" id="open" href="/driver/">Open Uvigo Driver</a></p>
+<p class="meta">The code expires; ask your carrier for a new one if it no longer works.</p>
+</div>
+<div id="nf">
+<h1>Page not found</h1>
+<p>That page doesn’t exist. <a href="/">Go to the home page</a>.</p>
+</div>
+<script>
+(function(){
+  var m = location.pathname.match(/^\/join\/([A-Za-z0-9-]{4,16})\/?$/);
+  if (!m) return;
+  var code = m[1].toUpperCase();
+  document.title = 'Join with code ' + code + ' | Uvigo Driver';
+  document.getElementById('nf').hidden = true;
+  document.getElementById('join').hidden = false;
+  document.getElementById('code').textContent = code;
+  document.getElementById('open').href = '/driver/#/join/' + encodeURIComponent(code);
+})();
+</script>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Uvigo · Massachusetts</span>
+<nav aria-label="Legal"><a href="/terms/">Terms of Service</a><a href="/terms/#cancellation">Cancellation Policy</a><a href="/privacy/">Privacy Policy</a><a href="/delete-account/">Delete your account</a></nav>
+</div></footer>
+</body>
+</html>
