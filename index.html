@@ -2,170 +2,297 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Uvigo | Instant prices for moving and delivery in MA</title>
 <meta name="description" content="Ship parcels, furniture and pallets across Massachusetts. See your price instantly, pay no customer fee, and release payment only after delivery.">
-<meta name="theme-color" content="#0F172A">
+<meta name="theme-color" content="#090D16">
 <link rel="icon" href="/favicon.png">
-<link rel="apple-touch-icon" href="/assets/logo.svg">
+<link rel="apple-touch-icon" href="/favicon.png">
 <meta property="og:title" content="Uvigo: moving and delivery across Massachusetts, priced up front">
 <meta property="og:description" content="Parcels, furniture and pallets, handled by local carriers. See your price before you book. Pay no customer fee.">
 <meta property="og:url" content="https://uvigo.one/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://uvigo.one/assets/screens/post.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" href="/assets/screens/post.jpg">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></g></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.5 1.5 0 0 1 0 2.1l-6.2 6.2a1.5 1.5 0 0 1-2.1 0z"/><circle cx="8.3" cy="8.3" r="1.4"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/><path d="M7.8 5.2l8.4 4.6"/></g></symbol>
+  <symbol id="i-sofa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 12.5a2 2 0 0 1 4 0V14h10v-1.5a2 2 0 0 1 4 0V18H3z"/><path d="M5 18v2M19 18v2"/></g></symbol>
+  <symbol id="i-pallet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M12 4v11M4 9.5h16"/><path d="M2.5 15h19M4 15v4M12 15v4M20 15v4M2.5 19h19"/></g></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></g></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></g></symbol>
+  <symbol id="i-sign" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c3-5 5-8 6.5-8S9 15 11 15s3-5 4.5-5S16 16 21 16"/><path d="M3 21h18"/></g></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 4l9 5.5M5 10v7M10 10v7M14 10v7M19 10v7M3 20h18"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-5 4z"/></g></symbol>
+</svg>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/logo.svg" alt="">Uvigo</a>
     <nav class="nav" aria-label="Main">
       <a class="link" href="#how">How it works</a>
-      <a class="link" href="#drive">For carriers</a>
-      <a class="link" href="#faq">FAQ</a>
-      <a class="btn btn-primary btn-sm" href="/app/">Get a price</a>
+      <a class="link" href="#map">Coverage</a>
+      <a class="link" href="#payment">Payment</a>
+      <a class="link" href="/drive/">For carriers</a>
+      <a class="btn btn-green btn-sm" href="/app/">Get a price</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero">
-    <div class="glow g1" data-parallax="0.25" aria-hidden="true"></div>
-    <div class="glow g2" data-parallax="-0.15" aria-hidden="true"></div>
-    <div class="wrap hero-grid">
-      <div data-reveal>
-        <span class="eyebrow">Now in Massachusetts</span>
-        <h1>Moving and delivery across Massachusetts, priced up front.</h1>
-        <p class="lead">Parcels, furniture and pallets, handled by local carriers. See your price before you book. Pay no customer fee.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="/app/">Get a price</a>
-          <a class="btn btn-ghost" href="#drive">Drive with Uvigo</a>
+  <!-- HERO -->
+  <div class="dark" data-hero>
+    <div class="grid-bg"></div>
+    <div class="glow g1" data-parallax="0.22"></div>
+    <div class="glow g2" data-parallax="-0.14"></div>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="pill" data-reveal><i></i>Now in Massachusetts</span>
+          <h1 data-reveal>Move anything across Massachusetts. <span class="accent">Priced before you book.</span></h1>
+          <p class="lead" data-reveal>Parcels, furniture and pallets, handled by reviewed local carriers. See the full price in about a minute. Your payment is held until the delivery is confirmed.</p>
+          <div class="cta-row" data-reveal>
+            <a class="btn btn-green" href="/app/">Get a price <svg><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-outline-dark" href="/drive/">Drive with Uvigo</a>
+          </div>
+          <div class="chips" data-reveal>
+            <span><svg><use href="#i-check"/></svg>$0 customer fee</span>
+            <span><svg><use href="#i-check"/></svg>Paid after delivery</span>
+            <span><svg><use href="#i-check"/></svg>Carriers reviewed</span>
+          </div>
+        </div>
+        <div class="stage" data-reveal="scale">
+          <div class="phone"><img src="/assets/screens/post.jpg" alt="Uvigo app: posting a shipment" width="560" height="953"></div>
+          <div data-parallax="0.12" class="float-l">
+            <div class="chip-card c-left">
+              <div class="k">Instant price · example</div>
+              <div class="money">$345</div>
+              <div>Box truck · Boston → Worcester</div>
+            </div>
+          </div>
+          <div data-parallax="-0.1" class="float-r">
+            <div class="chip-card c-right">
+              <div class="row"><span class="dot"><svg><use href="#i-lock"/></svg></span><div><b>Payment held</b><br><span style="color:#64748B">Released after delivery</span></div></div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="stage">
-        <div class="phone" data-reveal data-parallax-host>
-          <img src="/assets/app-shipping.jpg" width="600" height="797" alt="The Uvigo app: pick Parcels, Furniture or Commercial Freight">
+    </section>
+    <div class="stats">
+      <div class="wrap">
+        <div class="stat" data-reveal><div class="n"><em>$</em><span data-count="0">0</span></div><div class="l">customer fee</div></div>
+        <div class="stat" data-reveal><div class="n"><span data-count="24">24</span><em>h</em></div><div class="l">until payment auto-releases after delivery</div></div>
+        <div class="stat" data-reveal><div class="n"><span data-count="3">3</span></div><div class="l">ways to ship: parcels, moving, pallets</div></div>
+        <div class="stat" data-reveal><div class="n"><span data-count="351">351</span></div><div class="l">Massachusetts cities and towns</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT TOUR -->
+  <section id="how">
+    <div class="wrap">
+      <p class="kicker" data-reveal>How it works</p>
+      <h2 data-reveal>Three taps from “I need this moved” to “delivered”.</h2>
+      <div class="tour">
+        <div class="steps">
+          <div class="step on">
+            <div class="num">1</div>
+            <h3>Tell us what and where.</h3>
+            <p>Choose parcels, furniture or pallets, add the two addresses and a few details. Uvigo shows a full price right away.</p>
+            <ul><li>Stairs, elevator and loading help included in the price</li><li>Book now at that price, or wait for carrier offers</li></ul>
+            <img class="mobile-shot phone-sm" src="/assets/screens/post.jpg" alt="Posting a shipment" loading="lazy" width="560" height="953">
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>Follow every step.</h3>
+            <p>See who is driving, when the shipment is picked up and when it is on the way. Message the carrier in the app.</p>
+            <ul><li>Status updates as push notifications</li><li>In-app chat with photos</li></ul>
+            <img class="mobile-shot phone-sm" src="/assets/screens/track.jpg" alt="Tracking a shipment" loading="lazy" width="560" height="953">
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>Confirm, then the carrier is paid.</h3>
+            <p>The driver collects a signature and a photo at drop-off. You confirm, and only then is the payment released.</p>
+            <ul><li>Proof of delivery saved with your order</li><li>Report an issue with photos if something is wrong</li></ul>
+            <img class="mobile-shot phone-sm" src="/assets/screens/delivered.jpg" alt="Delivered with proof of delivery" loading="lazy" width="560" height="953">
+          </div>
         </div>
-        <div class="float" data-parallax="0.14">
-          <div class="quote" data-reveal aria-label="Example booking">
-            <div class="route"><span>Boston → Worcester</span><span class="tag">Example</span></div>
-            <div class="muted">Box truck · Loading help</div>
-            <div class="rows">
-              <div><span>Customer fee</span><b>$0</b></div>
-              <div><span>Held until delivery</span><b class="ok">✓</b></div>
-              <div><span>Photo + signature</span><b class="ok">✓</b></div>
+        <div class="pin">
+          <div class="phone light">
+            <div class="screens">
+              <img class="on" src="/assets/screens/post.jpg" alt="" width="560" height="953">
+              <img src="/assets/screens/track.jpg" alt="" loading="lazy" width="560" height="953">
+              <img src="/assets/screens/delivered.jpg" alt="" loading="lazy" width="560" height="953">
             </div>
           </div>
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- MAP -->
+  <div class="dark" id="map">
+    <div class="grid-bg"></div>
+    <div class="glow g1" data-parallax="0.16" style="top:10%"></div>
+    <section>
+      <div class="wrap map-wrap">
+        <div>
+          <p class="kicker" data-reveal>Coverage</p>
+          <h2 data-reveal>Built for Massachusetts. Only Massachusetts.</h2>
+          <p class="lead" data-reveal>Across town or across the state, from Boston to the Berkshires and down to the Cape. Every pickup and drop-off is checked against the state line.</p>
+          <div class="legend">
+            <div data-reveal><b>Boston</b><span>Cambridge, Somerville, Quincy and the inner suburbs</span></div>
+            <div data-reveal><b>Central</b><span>Worcester, Lowell and the I-495 belt</span></div>
+            <div data-reveal><b>West &amp; South</b><span>Springfield, Pittsfield, New Bedford, Cape Cod</span></div>
+          </div>
+        </div>
+        <div data-reveal="scale">
+          <svg class="ma" data-draw viewBox="-30 -770 1260 800" role="img" aria-label="Map of Massachusetts with routes between Boston, Worcester, Springfield, Lowell and Cape Cod">
+            <defs>
+              <linearGradient id="routeGrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+            </defs>
+            <path class="land" d="M 0 -388.8 L 87.6 -681.7 508.4 -661.7 732.8 -654.1 748.7 -674.2 756.6 -676.3 768.6 -672.8 767.3 -694.5 774.2 -703.4 786.2 -709.6 807.6 -703.3 812.7 -718.9 818.5 -726.2 839.9 -730.9 852.2 -738.1 861.1 -739 867.7 -737 879.2 -728 887.6 -732.6 891.9 -731.9 893.9 -705.8 899.7 -678.8 892.7 -674.7 896.7 -671.8 896.7 -665.6 901.8 -655.7 931.8 -637.5 938.4 -647.4 945 -651.9 952.8 -653.3 956.4 -650.2 956.1 -641.1 967 -640.7 965.8 -630.3 970.9 -630.7 972.5 -628 965.8 -620.7 960.9 -624 957.4 -621.9 945.4 -601.3 940 -599.8 935.9 -601.4 935.4 -604.2 923.3 -593 916.5 -596 912.5 -594.3 912 -591 906.2 -589.8 900.9 -573.8 886.2 -575.7 888.2 -573.6 886.5 -555.9 876.8 -557.2 877.5 -553.4 872 -554.5 865.7 -545.4 856.3 -548.6 853.7 -540.2 863.5 -533.2 865 -528.7 863.1 -525.8 856.3 -528.8 854.5 -526.4 849.5 -527.6 848.4 -543.2 846.2 -541.2 836.7 -524.5 839.4 -519.3 844.4 -517 844.2 -504.1 847.8 -495.6 844.4 -495.1 836 -505.1 836.8 -501.5 831 -499.4 827.9 -488.6 818.8 -487.1 822.2 -481.9 827.6 -480.6 831.1 -483.4 836.9 -482.7 844.2 -492.3 848.4 -489.2 843.9 -481.1 833.6 -476.4 826.3 -469.5 833.7 -463.8 839.7 -463.2 844 -466.1 842.8 -477.3 850.8 -482.8 856.7 -483.4 859.1 -480.8 870.2 -482.9 878 -466.9 890.6 -465.3 894.5 -461.4 908.8 -458.1 914.1 -445.4 917 -445.9 928.1 -438.6 929.4 -426.3 934.1 -414.4 943.2 -400.4 942.7 -397.2 953.8 -383.8 951.3 -371.6 966.4 -350.6 965.8 -345 951 -334.2 953.7 -328 959.3 -320.2 970.4 -324.4 986.5 -312.9 987.1 -308.6 984.3 -305 989.3 -295.8 991.7 -281.6 986.2 -267.9 986.9 -263 994 -253.3 1009.3 -240.5 1025.6 -234.1 1069.5 -229.5 1078.1 -220.8 1094.5 -235.3 1143 -247.5 1155.5 -254.1 1160.6 -260.7 1159 -291.5 1160.9 -296.6 1154.1 -300 1155.1 -304.3 1150.6 -312.4 1145.4 -306.7 1145.2 -289.6 1142.4 -288.9 1137.2 -293.3 1134.3 -327.8 1135.7 -340.8 1129 -361.1 1120.8 -368.1 1109.1 -371 1104.5 -369.1 1101.6 -364.4 1103.6 -362.1 1109.5 -364.1 1110.1 -358.5 1105.5 -353.3 1097.7 -352.3 1078.3 -373.9 1085 -382.9 1101.2 -385.7 1134.6 -375.2 1153.1 -358.4 1174.8 -317.2 1189.3 -262.8 1192.4 -223.9 1187.3 -223.1 1188.2 -216 1184.6 -214 1187.1 -212.8 1186.7 -203 1180.4 -185.7 1176.4 -186.1 1173.3 -191.4 1162.8 -199.3 1144.7 -194.1 1134.6 -194.5 1119.5 -189 1103.8 -188.1 1084.1 -177.8 1078.9 -169.8 1074.1 -171.3 1073 -181.2 1068.4 -181.4 1070.6 -178.9 1068.8 -176.7 1049.9 -181.6 1039.6 -170.4 1021.9 -168 1015.2 -154.9 1005.8 -145.1 956.2 -137.4 949.8 -127.4 945.6 -127.8 945.4 -125.4 922.1 -109.1 907.6 -95.1 891.8 -90.4 886.1 -85 850.6 -76.1 846.9 -83.7 855 -94.1 856.4 -103.1 861 -104.9 868.7 -97.1 909.1 -123 915.2 -123.3 915.6 -128.9 929.9 -137.7 935.5 -134.8 938 -137.9 940.9 -137 945.6 -142.8 946.8 -152 950.8 -156.9 946.4 -176.7 950.7 -178.6 946.5 -183.9 948 -188.2 955.7 -191.9 946.8 -193.4 946.5 -197 950.5 -199.7 944.8 -200.4 943.4 -202.7 955.2 -213.5 951.6 -216.7 940.5 -204.7 939 -209 943.2 -215.7 938.5 -218.9 927.8 -220.5 932.9 -215.1 928.8 -195.1 916.3 -195 911.3 -182.9 904.1 -187.6 897.4 -175.8 883.8 -175.1 885.2 -171.5 890.9 -170.3 896.4 -163.3 893.4 -156.1 884.4 -160.8 883 -156.2 878.9 -157 874.1 -175.8 871.5 -177.3 864.5 -174.1 868.8 -162.9 866.8 -159.9 861.1 -161.8 858 -169.4 858.9 -161.8 853.9 -153 859.1 -137.8 852.8 -136.9 849.7 -125.7 846 -126.5 844.6 -132.6 842.5 -132.9 840.3 -123.2 829.2 -123.9 822.7 -119.1 822.4 -110.7 818.1 -111.4 818.1 -118 812.8 -122.1 805.3 -123 803.1 -120.2 792.3 -117.8 787.4 -162.1 783.9 -170.7 786.8 -190.9 766.6 -197.3 744.5 -231.5 722.2 -244.1 717.4 -252.6 715.3 -264.2 718.8 -270 716.9 -273.6 719.6 -281.7 717.8 -295.8 703.8 -295.2 703.8 -349.5 566.8 -344.9 565.1 -351.8 329.2 -358.4 304.9 -354.4 298.8 -354.8 297.7 -357.3 252.8 -360.3 247.1 -345.8 229.6 -343.4 229.4 -360.8 4.6 -371 Z M 849.6 -466 L 850.7 -459.5 855.9 -462.4 866 -461.8 870 -455.2 865.8 -466.3 868.3 -469.2 866.8 -473.3 856.4 -470.4 852.1 -465.1 Z M 849.9 -457.3 L 849 -458.3 849.4 -457.1 Z M 935.6 -604.6 L 938.1 -605.2 940.6 -608.8 936.9 -609.9 Z M 901.1 -583.9 L 893.6 -589.6 879.2 -584.8 897.2 -585.1 Z M 1185.9 -230 L 1186 -232.2 1182.1 -239.8 1180.8 -236.4 Z M 934.3 -342.6 L 945.7 -328.6 944.4 -336.6 949 -350.7 957.8 -351.8 948.8 -363.7 943.2 -357 943.7 -344.5 Z M 802.9 -437.6 L 805.2 -435.7 814.8 -436.6 817.3 -442.8 Z M 796 -468.2 L 796.1 -468.3 796 -468.2 Z M 628.7 -571.7 L 624.8 -573.4 625.2 -566.5 Z M 436.2 -615.1 L 436.9 -615.4 436.8 -616.6 Z M 438.7 -621.6 L 448.9 -621.6 445.8 -629 440.8 -627 Z M 399.7 -499.2 L 405 -501.9 406 -510.2 409.8 -515.7 422.5 -511.6 423.5 -517.9 428.6 -521.8 432.1 -529.3 429.5 -534.1 431.5 -542.2 414.7 -559.3 416.2 -564.7 407.5 -556.4 409.9 -539.6 400.1 -523.8 Z M 95.2 -512.9 L 108.7 -492 112.4 -494 115.4 -490.5 115.6 -492.3 108.1 -498.4 106.7 -504.4 115.3 -514.7 113.4 -518.4 115.1 -522.4 107.1 -530.3 105.5 -524.3 99.5 -521.1 Z M 117.3 -488.9 L 115.9 -489.8 117.2 -487.9 Z M 1080.9 -41.7 L 1088 -38.5 1090.9 -31.8 1099 -25.9 1102.4 -28.3 1098.2 -28.1 1096.9 -31.5 1102.7 -34.9 1127.9 -34.6 1139.8 -37 1151.2 -46.6 1157.3 -59 1157.5 -67.2 1149.5 -74.1 1149.3 -78 1151.5 -78.9 1164.2 -65.3 1182.8 -30.2 1184 -19.8 1181.9 -13.7 1169 -7.2 1129.9 -7.7 1110.1 -14.1 1081.7 -27.9 1073.4 -39.1 1062.7 -47.3 1061.5 -52.4 1072.6 -52.8 Z M 916.9 -37 L 915.3 -30.4 895.7 0 880.7 -23.1 896.6 -37 884.4 -50.6 885.8 -58.2 896 -61 909.1 -60.3 927.2 -84.8 932.7 -98.4 941.1 -101.7 965.2 -120.5 985.6 -109.1 988.2 -88.9 1004.8 -82.3 1012.5 -93.7 1020.1 -92.8 1023.2 -86 1021.2 -49.5 950.6 -48.9 924.5 -42.9 Z"/>
+            <path id="r1" class="route r1" pathLength="1" d="M811.5 -503.1 Q690 -560 566.3 -459.6"/>
+            <path class="route r2" pathLength="1" d="M566.3 -459.6 Q430 -470 305.5 -390.1"/>
+            <path class="route r3" pathLength="1" d="M726.4 -624.2 Q800 -590 794.7 -509"/>
+            <path class="route r4" pathLength="1" d="M811.5 -503.1 Q1010 -420 1072 -191.3"/>
+            <path class="route r4" pathLength="1" d="M305.5 -390.1 Q180 -470 91.8 -548.6"/>
+            <path class="route r3" pathLength="1" d="M811.5 -503.1 Q860 -330 854.7 -181.7"/>
+            <g class="city"><circle class="halo" cx="811.5" cy="-503.1" r="12"/><circle class="c" cx="811.5" cy="-503.1" r="8"/><text x="832" y="-494">Boston</text></g>
+            <g class="city minor"><circle class="c" cx="794.7" cy="-509" r="5"/><text x="632" y="-502">Cambridge</text></g>
+            <g class="city"><circle class="halo" cx="566.3" cy="-459.6" r="10"/><circle class="c" cx="566.3" cy="-459.6" r="7"/><text x="520" y="-422">Worcester</text></g>
+            <g class="city"><circle class="halo" cx="305.5" cy="-390.1" r="10"/><circle class="c" cx="305.5" cy="-390.1" r="7"/><text x="248" y="-352">Springfield</text></g>
+            <g class="city"><circle class="c" cx="726.4" cy="-624.2" r="7"/><text x="660" y="-650">Lowell</text></g>
+            <g class="city"><circle class="c" cx="91.8" cy="-548.6" r="6"/><text x="40" y="-580">Pittsfield</text></g>
+            <g class="city"><circle class="c" cx="1072" cy="-191.3" r="6"/><text x="1000" y="-152">Hyannis</text></g>
+            <g class="city"><circle class="c" cx="854.7" cy="-181.7" r="6"/><text x="740" y="-146">New Bedford</text></g>
+            <circle class="truck" r="9"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#r1"/></animateMotion></circle>
+          </svg>
+        </div>
+      </div>
+    </section>
   </div>
 
-  <section class="alt" id="ship">
-    <div class="wrap">
-      <h2 data-reveal>Three ways to ship</h2>
-      <p class="sub" data-reveal>Pick what you are moving. The form changes to ask only what matters.</p>
-      <div class="grid3">
-        <div class="card" data-reveal>
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
-          <h3>Parcels &amp; boxes</h3>
-          <p>Same-day runs in a sedan or cargo van. Add rush if it can’t wait.</p>
-        </div>
-        <div class="card" data-reveal>
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"/><path d="M2 14h20v4H2zM6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3M5 18v2M19 18v2"/></svg></div>
-          <h3>Furniture &amp; moving</h3>
-          <p>One couch or a full apartment. Tell us about stairs and elevators, and add loading help.</p>
-        </div>
-        <div class="card" data-reveal>
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h13v10H1zM14 10h4l4 4v3h-8z"/><circle cx="5.5" cy="18.5" r="1.5"/><circle cx="17.5" cy="18.5" r="1.5"/></svg></div>
-          <h3>Pallets &amp; freight</h3>
-          <p>Box trucks and flatbeds, with liftgate or forklift on request.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="how">
-    <div class="wrap">
-      <h2 data-reveal>How it works</h2>
-      <p class="sub" data-reveal>About a minute to post. No phone calls, no quotes to chase.</p>
-      <div class="grid3">
-        <div class="card" data-reveal><div class="step-n">STEP 1</div><h3>Post your shipment</h3><p>Pickup, drop-off and what’s moving.</p></div>
-        <div class="card" data-reveal><div class="step-n">STEP 2</div><h3>See your price</h3><p>Book now at the Uvigo price, or compare offers from local carriers.</p></div>
-        <div class="card" data-reveal><div class="step-n">STEP 3</div><h3>Track and confirm</h3><p>Follow each step. The carrier is paid only after a signed, photographed delivery.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt">
-    <div class="wrap">
-      <h2 data-reveal>Why people choose Uvigo</h2>
-      <p class="sub" data-reveal>Clear numbers, money that waits for delivery, and carriers we check.</p>
-      <div class="grid2">
-        <div class="card" data-reveal><h3>The price you see is the price you pay</h3><p>No customer platform fee, and nothing added at checkout. Uvigo’s commission is paid by the carrier.</p></div>
-        <div class="card" data-reveal><h3>Your payment is held until delivery</h3><p>Your card is authorized when you book. The carrier is paid after the drop-off is confirmed.</p></div>
-        <div class="card" data-reveal><h3>Carriers are reviewed</h3><p>Each carrier submits a USDOT number and a certificate of insurance before taking jobs. Moving jobs go only to carriers with their own MA DPU household-goods license.</p></div>
-        <div class="card" data-reveal><h3>Real support</h3><p>Report an issue on any order, with photos, and reach a person on our support team.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="drive">
-    <div class="wrap">
-      <div class="drive" data-reveal>
-        <div>
-          <h2>Haul local loads. See your pay first.</h2>
-          <p>Uvigo Driver shows every load with your take-home pay in dollars before you accept. Book at the posted price or send your own. Payouts go to your bank after delivery.</p>
-          <ul>
-            <li>Free to join. Commission only on completed jobs.</li>
-            <li>Owner-operators and fleets welcome. Invite your drivers with a code.</li>
-            <li>Moving jobs need your own MA DPU household-goods license.</li>
-            <li><span><b>Founding Carrier offer:</b> the first carriers approved in Boston pay an 8% commission for their first 3 months.</span></li>
-          </ul>
-          <a class="btn btn-green" href="/driver/">Join as a carrier</a>
-        </div>
-        <div class="payout" data-parallax="0.1" aria-label="Example payout">
-          <div><span>Customer pays</span><span>$200.00</span></div>
-          <div><span>Uvigo commission (12%)</span><span>−$24.00</span></div>
-          <div class="net"><span>Your take-home</span><span>$176.00</span></div>
-          <div style="font-size:13px;color:#94A3B8;padding-top:10px">Example. The exact numbers are shown on every load before you accept.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt" id="faq">
-    <div class="wrap" style="max-width:820px">
-      <h2 data-reveal>Questions</h2>
-      <details data-reveal><summary>Is there a fee for customers?</summary><p>No. You pay the price shown for your shipment. Uvigo’s commission is paid by the carrier.</p></details>
-      <details data-reveal><summary>When is my card charged?</summary><p>Your card is authorized when you book. The payment is released to the carrier after delivery is confirmed, or automatically 24 hours after a completed delivery if you don’t respond.</p></details>
-      <details data-reveal><summary>Can I cancel?</summary><p>Yes. Cancellation is free until 2 hours before pickup. Closer than that, or once the driver is on the way, a fee of 20% (minimum $25) applies. After pickup, contact support to open a dispute. <a href="/terms/#cancellation">Full cancellation policy</a>.</p></details>
-      <details data-reveal><summary>What if something is damaged?</summary><p>Report an issue from the order screen with photos. Our support team reviews the delivery photos and signature and can hold the payment while the case is open.</p></details>
-      <details data-reveal><summary>Who performs moving jobs?</summary><p>Independent local carriers. Uvigo is a marketplace and does not perform moves itself. Furniture and moving jobs are offered only to carriers whose own Massachusetts DPU household-goods license we have on file and reviewed.</p></details>
-      <details data-reveal><summary>Where does Uvigo operate?</summary><p>Massachusetts only, for now: Boston, Cambridge, Worcester, Lowell, Springfield and the towns in between.</p></details>
-      <details data-reveal><summary>How do carriers get paid?</summary><p>Through Stripe, directly to their bank account, after a confirmed delivery.</p></details>
-    </div>
-  </section>
-
+  <!-- WAYS TO SHIP -->
   <section>
-    <div class="wrap" style="text-align:center">
-      <h2 data-reveal>Ready to move something?</h2>
-      <p class="sub" style="margin-left:auto;margin-right:auto">Get a price in about a minute. Have a truck or van? Drive with Uvigo.</p>
-      <div class="cta-row" style="justify-content:center">
-        <a class="btn btn-primary" href="/app/">Get a price</a>
-        <a class="btn btn-ghost" href="/driver/">Drive with Uvigo</a>
+    <div class="wrap">
+      <p class="kicker center" data-reveal>Three ways to ship</p>
+      <h2 class="center" data-reveal>One app for small boxes and full trucks.</h2>
+      <p class="sub center" data-reveal>Pick what you are moving. The form changes to ask only what matters for that load.</p>
+      <div class="grid3">
+        <article class="card" data-reveal><span class="shine"></span><div class="ill a"><svg><use href="#i-box"/></svg></div><h3>Parcels &amp; boxes</h3><p>Same-day deliveries across town or across the state. Weight in pounds, a count and an urgent option.</p><div class="veh">Sedan · Cargo van</div></article>
+        <article class="card" data-reveal><span class="shine"></span><div class="ill b"><svg><use href="#i-sofa"/></svg></div><h3>Furniture &amp; moving</h3><p>A sofa from the store or a whole apartment. List the items, the floors and elevators, and add loading help.</p><div class="veh">Sprinter van · Box truck</div></article>
+        <article class="card" data-reveal><span class="shine"></span><div class="ill c"><svg><use href="#i-pallet"/></svg></div><h3>Pallets &amp; freight</h3><p>For shops and warehouses. Pallet count, total weight, dimensions, and liftgate or forklift needs.</p><div class="veh">Box truck · Flatbed</div></article>
       </div>
     </div>
   </section>
+
+  <!-- PAYMENT TIMELINE -->
+  <section id="payment" class="tint">
+    <div class="wrap">
+      <p class="kicker center" data-reveal>Your money, step by step</p>
+      <h2 class="center" data-reveal>The price you see is the price you pay.</h2>
+      <p class="sub center" data-reveal>No customer fee, ever. Uvigo’s commission comes out of the carrier’s side. Your card is only charged for real once you have your shipment.</p>
+      <div class="timeline" data-draw>
+        <div class="bar"></div>
+        <div class="tl" data-reveal><div class="o"><svg><use href="#i-tag"/></svg></div><h3>Book</h3><p>Accept the instant price or pick a carrier’s offer.</p></div>
+        <div class="tl" data-reveal><div class="o"><svg><use href="#i-lock"/></svg></div><h3>Held</h3><p>The amount is authorized on your card, not sent to anyone.</p></div>
+        <div class="tl" data-reveal><div class="o"><svg><use href="#i-sign"/></svg></div><h3>Delivered</h3><p>Signature and photo at drop-off, saved to your order.</p></div>
+        <div class="tl" data-reveal><div class="o"><svg><use href="#i-bank"/></svg></div><h3>Released</h3><p>After you confirm, or 24 hours after delivery, the carrier is paid.</p></div>
+      </div>
+      <p class="center note-line" data-reveal>Free cancellation until 2 hours before pickup. <a href="/terms/#cancellation">See the cancellation policy</a>.</p>
+    </div>
+  </section>
+
+  <!-- CARRIER BAND -->
+  <div class="dark">
+    <div class="grid-bg"></div>
+    <div class="glow g2" data-parallax="-0.12" style="bottom:auto;top:20%"></div>
+    <section>
+      <div class="wrap duo">
+        <div>
+          <p class="kicker" data-reveal>For carriers</p>
+          <h2 data-reveal>Know your take-home before you take the load.</h2>
+          <p class="lead" data-reveal>Uvigo Driver shows the price, the commission and your net payout on every job. Accept the posted price in one tap or send your own.</p>
+          <ul class="checks">
+            <li data-reveal>Paid to your bank through Stripe after each confirmed delivery</li>
+            <li data-reveal>Add your company drivers. They see jobs and routes, never prices.</li>
+            <li data-reveal>Signature and photo proof of delivery built in</li>
+          </ul>
+          <div class="cta-row" data-reveal>
+            <a class="btn btn-green" href="/drive/">See how carriers earn <svg><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="phones">
+          <div class="p1" data-parallax="0.08"><div class="phone" data-reveal="left"><img src="/assets/screens/quickbid.jpg" alt="Uvigo Driver: accept a load at the posted price" loading="lazy" width="560" height="953"></div></div>
+          <div class="p2" data-parallax="-0.08"><div class="phone" data-reveal="right"><img src="/assets/screens/earnings.jpg" alt="Uvigo Driver: earnings and payouts" loading="lazy" width="560" height="953"></div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- TRUST -->
+  <section>
+    <div class="wrap">
+      <p class="kicker center" data-reveal>Why Uvigo</p>
+      <h2 class="center" data-reveal>Quietly careful about the details.</h2>
+      <div class="grid3" style="margin-top:40px">
+        <article class="card" data-reveal><span class="shine"></span><div class="ill b"><svg><use href="#i-shield"/></svg></div><h3>Carriers are reviewed</h3><p>USDOT number, EIN and certificate of insurance are checked before a carrier can bid. Moving jobs need the carrier’s own MA DPU license on file.</p></article>
+        <article class="card" data-reveal><span class="shine"></span><div class="ill c"><svg><use href="#i-card"/></svg></div><h3>Payments through Stripe</h3><p>Card, Apple Pay or Google Pay. Uvigo never stores your card number.</p></article>
+        <article class="card" data-reveal><span class="shine"></span><div class="ill a"><svg><use href="#i-chat"/></svg></div><h3>Real people for problems</h3><p>Report an issue from any order. Support sees the photos and signature and can hold the payment while a case is open.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="tint">
+    <div class="wrap">
+      <h2 class="center" data-reveal>Questions</h2>
+      <div class="faq">
+        <details data-reveal><summary>Is there a fee for customers?</summary><p>No. You pay the price shown for your shipment. Uvigo’s commission is paid by the carrier.</p></details>
+        <details data-reveal><summary>When is my card charged?</summary><p>Your card is authorized when you book. The payment is released to the carrier after delivery is confirmed, or automatically 24 hours after a completed delivery if you don’t respond.</p></details>
+        <details data-reveal><summary>Can I cancel?</summary><p>Yes. Cancellation is free until 2 hours before pickup. Closer than that, or once the driver is on the way, a fee of 20% (minimum $25) applies. After pickup, contact support to open a dispute. <a href="/terms/#cancellation">Full cancellation policy</a>.</p></details>
+        <details data-reveal><summary>What if something is damaged?</summary><p>Report an issue from the order screen with photos. Our support team reviews the delivery photos and signature and can hold the payment while the case is open.</p></details>
+        <details data-reveal><summary>Who performs moving jobs?</summary><p>Independent local carriers. Uvigo is a marketplace and does not perform moves itself. Furniture and moving jobs are offered only to carriers whose own Massachusetts DPU household-goods license we have on file and reviewed.</p></details>
+        <details data-reveal><summary>Where does Uvigo operate?</summary><p>Massachusetts only, for now: Boston, Cambridge, Worcester, Lowell, Springfield and the towns in between.</p></details>
+        <details data-reveal><summary>How do carriers get paid?</summary><p>Through Stripe, directly to their bank account, after a confirmed delivery.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <div class="dark">
+    <div class="grid-bg"></div>
+    <div class="glow g1" data-parallax="0.18"></div>
+    <section class="final">
+      <div class="wrap" style="position:relative;z-index:2">
+        <h2 data-reveal>Ready when your stuff is.</h2>
+        <p class="lead" data-reveal style="margin-left:auto;margin-right:auto">Get a price in about a minute. Have a truck or a van? Earn with Uvigo Driver.</p>
+        <div class="cta-row" data-reveal style="justify-content:center">
+          <a class="btn btn-green" href="/app/">Get a price <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline-dark" href="/drive/">Drive with Uvigo</a>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 Uvigo · Massachusetts</span>
     <nav aria-label="Legal">
+      <a href="/drive/">For carriers</a>
       <a href="/terms/">Terms of Service</a>
       <a href="/terms/#cancellation">Cancellation Policy</a>
       <a href="/privacy/">Privacy Policy</a>
