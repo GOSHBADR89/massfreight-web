@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Drive with Uvigo | Loads across Massachusetts, payout shown up front</title>
 <meta name="description" content="For owner-operators and fleets in Massachusetts: see your take-home pay before you accept, get paid through Stripe after delivery, and add your company drivers.">
-<meta name="theme-color" content="#090D16">
+<meta name="theme-color" content="#FAFAFA">
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <meta property="og:title" content="Drive with Uvigo">
@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="preload" as="image" href="/assets/screens/quickbid.jpg">
 </head>
-<body>
+<body class="driver">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -39,203 +39,248 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/logo.svg" alt="">Uvigo <span style="font-weight:500;opacity:.7">Driver</span></a>
-    <nav class="nav" aria-label="Main">
+    <a class="brand" href="/"><img src="/assets/logo.svg" alt="">Uvigo<span>Driver</span></a>
+    <button class="menu" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menu" hidden>
+      <span></span><span></span>
+    </button>
+    <nav class="links" id="main-nav" aria-label="Main">
       <a class="link" href="#earn">Earnings</a>
       <a class="link" href="#roles">Who it’s for</a>
       <a class="link" href="#requirements">Requirements</a>
-      <a class="link" href="/">For customers</a>
-      <a class="btn btn-green btn-sm" href="/driver/">Sign up</a>
+      <a class="link" href="/">For customers<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </nav>
+    <div class="primary"><a class="btn btn-primary" href="/driver/">Sign up<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
   </div>
 </header>
-
 <main>
-  <div class="dark" data-hero>
-    <div class="grid-bg"></div>
-    <div class="glow g1" data-parallax="0.22"></div>
-    <div class="glow g2" data-parallax="-0.14"></div>
-    <section class="hero">
-      <div class="wrap">
-        <div>
-          <span class="pill" data-reveal><i></i>Uvigo Driver · Massachusetts</span>
-          <h1 data-reveal>Your truck. Your price. <span class="accent">Your payout, shown first.</span></h1>
-          <p class="lead" data-reveal>Parcels, moving and pallet loads from Boston to the Berkshires. Every job shows the price, Uvigo’s commission and exactly what you take home, before you accept.</p>
-          <div class="cta-row" data-reveal>
-            <a class="btn btn-green" href="/driver/">Start sign-up <svg><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-outline-dark" href="#earn">Calculate your payout</a>
-          </div>
-          <div class="chips" data-reveal>
-            <span><svg><use href="#i-check"/></svg>Free to join</span>
-            <span><svg><use href="#i-check"/></svg>Paid via Stripe after delivery</span>
-            <span><svg><use href="#i-check"/></svg>Compensated for late customer cancellations</span>
-          </div>
+
+  <section class="hero dark">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="location"><i></i>Uvigo Driver · Massachusetts</p>
+        <h1>See your pay.<br><span>Pick your load.</span></h1>
+        <p class="lead">Deliver parcels, furniture and pallets across Massachusetts. See the job price, commission and your payout before you accept.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/driver/">Start sign-up<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn secondary" href="#earn">Calculate payout</a>
         </div>
-        <div class="stage" data-reveal="scale">
-          <div class="phone"><img src="/assets/screens/quickbid.jpg" alt="Uvigo Driver: accept a load at the posted price" width="560" height="953"></div>
-          <div data-parallax="0.12" class="float-l">
-            <div class="chip-card c-left">
-              <div class="k">You take home · example</div>
-              <div class="money">$303.60</div>
-              <div>on a $345 job at 12%</div>
-            </div>
-          </div>
-          <div data-parallax="-0.1" class="float-r">
-            <div class="chip-card c-right">
-              <div class="row"><span class="dot"><svg><use href="#i-bank"/></svg></span><div><b>Payout sent</b><br><span style="color:#64748B">To your bank via Stripe</span></div></div>
-            </div>
-          </div>
-        </div>
+        <div class="proof"><span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Free to join</span><span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Paid via Stripe</span></div>
       </div>
-    </section>
-    <div class="stats">
-      <div class="wrap">
-        <div class="stat" data-reveal><div class="n"><em>$</em><span data-count="0">0</span></div><div class="l">to sign up</div></div>
-        <div class="stat" data-reveal><div class="n"><span data-count="12">12</span><em>%</em></div><div class="l">standard commission, shown on every job</div></div>
-        <div class="stat" data-reveal><div class="n"><span data-count="1">1</span></div><div class="l">tap to accept the posted price</div></div>
-        <div class="stat" data-reveal><div class="n"><span data-count="3">3</span></div><div class="l">load types: parcels, moving, pallets</div></div>
+      <div class="pair" data-reveal>
+        <div class="handset" data-parallax="-0.04"><div class="phone quickbid">
+          <div class="display">
+            <div class="status" aria-hidden="true">
+              <span>9:41</span><i></i>
+              <svg viewBox="0 0 59 14" fill="currentColor">
+                <path d="M0 9h3v4H0zm4.6-3h3v7h-3zm4.6-3h3v10h-3zm4.6-2.5h3V13h-3zM21 5q8-8 16 0l-1.8 1.8q-6.2-6.2-12.4 0zM24 8q5-5 10 0l-1.8 1.8q-3.2-3.2-6.4 0zM27 11q2-2 4 0l-2 2z"/>
+                <rect x="40" y="2" width="16" height="10" rx="2.5" fill="none" stroke="currentColor"/>
+                <rect x="41.5" y="3.5" width="13" height="7" rx="1.6"/><path d="M57 5q3 2 0 4Z"/>
+              </svg>
+            </div>
+            <img src="/assets/screens/quickbid.jpg" alt="Accept a posted price in Uvigo Driver" fetchpriority="high" width="560" height="953">
+            <div class="home-bar" aria-hidden="true"></div>
+          </div>
+        </div></div>
+        <div class="handset" data-parallax="0.038"><div class="phone earnings">
+          <div class="display">
+            <div class="status" aria-hidden="true">
+              <span>9:41</span><i></i>
+              <svg viewBox="0 0 59 14" fill="currentColor">
+                <path d="M0 9h3v4H0zm4.6-3h3v7h-3zm4.6-3h3v10h-3zm4.6-2.5h3V13h-3zM21 5q8-8 16 0l-1.8 1.8q-6.2-6.2-12.4 0zM24 8q5-5 10 0l-1.8 1.8q-3.2-3.2-6.4 0zM27 11q2-2 4 0l-2 2z"/>
+                <rect x="40" y="2" width="16" height="10" rx="2.5" fill="none" stroke="currentColor"/>
+                <rect x="41.5" y="3.5" width="13" height="7" rx="1.6"/><path d="M57 5q3 2 0 4Z"/>
+              </svg>
+            </div>
+            <img src="/assets/screens/earnings.jpg" alt="Carrier earnings and bank payouts in Uvigo Driver" fetchpriority="high" width="560" height="953">
+            <div class="home-bar" aria-hidden="true"></div>
+          </div>
+        </div></div>
       </div>
     </div>
-  </div>
+  </section>
+  
+  <dl class="wrap stats">
+    <div><dt>To sign up</dt><dd>$0</dd></div>
+    <div><dt>Standard commission</dt><dd>12%</dd></div>
+    <div><dt>To accept the posted price</dt><dd>1 tap</dd></div>
+    <div><dt>Load types</dt><dd>3</dd></div>
+  </dl>
 
-  <!-- CALCULATOR -->
-  <section id="earn">
-    <div class="wrap calc-wrap">
-      <div>
-        <p class="kicker" data-reveal>Payout calculator</p>
-        <h2 data-reveal>Do the math before you drive.</h2>
-        <p class="sub" data-reveal>Uvigo charges customers nothing extra. The commission comes out of the job price, and the app shows the split on every load, exactly like this.</p>
-        <ul class="plain" data-reveal>
-          <li>Accept the posted price, or send your own offer</li>
-          <li>The amount is held on the customer’s card when they book</li>
-          <li>Released to you after the delivery is confirmed, or 24 hours after drop-off</li>
+
+  <!-- The original calculator below owns all rates, balances and rounding. -->
+  <section class="section" id="earn">
+    <div class="wrap split">
+      <div class="calc-copy">
+        <div data-reveal>
+          <p class="eyebrow">Payout calculator</p>
+          <h2>Your take-home pay.</h2>
+          <p class="lead">See how commission affects your payout. Customers pay no extra fee.</p>
+        </div>
+        <ul class="checks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Accept the posted price or send your own offer.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>The amount is held on the customer’s card at booking.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Payment is released after delivery is confirmed or 24 hours after drop-off.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>You receive the late customer cancellation fee less commission.</li>
         </ul>
       </div>
-      <div class="calc" data-reveal="scale" id="calc">
-        <label for="price">Job price the customer pays</label>
-        <div class="in"><span>$</span><input id="price" type="number" inputmode="decimal" min="25" max="5000" step="1" value="345" aria-describedby="calc-note"></div>
-        <input id="range" type="range" min="25" max="2000" step="5" value="345" aria-label="Job price">
-        <div class="seg" role="group" aria-label="Commission rate">
-          <button type="button" class="on" data-rate="12">Standard · 12%</button>
-          <button type="button" data-rate="8">Founding · 8%</button>
+      <div class="calc" id="calc" data-reveal>
+        <div class="price-row">
+          <label for="price">Job price</label>
+          <div class="amount"><span>$</span><input id="price" type="number" inputmode="decimal" min="25" max="5000" step="1" value="345" aria-describedby="calc-note"></div>
         </div>
-        <div class="line"><span>Customer pays</span><b id="o-price">$345.00</b></div>
-        <div class="line fee"><span>Uvigo commission (<span id="o-rate">12</span>%)</span><b id="o-fee">−$41.40</b></div>
-        <div class="net"><span>You take home</span><b id="o-net">$303.60</b></div>
+        <div class="slider">
+          <div class="track" aria-hidden="true"></div>
+          <input id="range" type="range" min="25" max="2000" step="5" value="345" aria-label="Job price">
+        </div>
+        <div class="range-labels" aria-hidden="true"><span>$25</span><span>$2,000</span></div>
+        <div class="seg" role="group" aria-label="Commission rate">
+          <button type="button" class="on" data-rate="12" aria-pressed="true">Standard · 12%</button>
+          <button type="button" data-rate="8" aria-pressed="false">Founding · 8%</button>
+        </div>
+        <div class="summary">
+          <div class="line"><span>Customer pays</span><b id="o-price">$345.00</b></div>
+          <div class="line"><span>Uvigo commission (<span id="o-rate">12</span>%)</span><b id="o-fee">−$41.40</b></div>
+        </div>
+        <div class="net" aria-live="polite" aria-atomic="true">
+          <span><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg>You take home</span><b id="o-net">$303.60</b>
+        </div>
         <small id="calc-note">Example only. Stripe’s payout terms apply. Your exact rate is shown in the app before you accept.</small>
       </div>
     </div>
   </section>
 
-  <!-- PRODUCT -->
-  <div class="dark">
-    <div class="grid-bg"></div>
-    <div class="glow g2" data-parallax="-0.12" style="bottom:auto;top:15%"></div>
-    <section>
-      <div class="wrap duo">
-        <div class="phones">
-          <div class="p1" data-parallax="0.08"><div class="phone" data-reveal="left"><img src="/assets/screens/bid.jpg" alt="Uvigo Driver: send your own price" loading="lazy" width="560" height="953"></div></div>
-          <div class="p2" data-parallax="-0.08"><div class="phone" data-reveal="right"><img src="/assets/screens/earnings.jpg" alt="Uvigo Driver: earnings" loading="lazy" width="560" height="953"></div></div>
-        </div>
+  <section class="section showcase dark">
+    <div class="wrap split">
+      <div data-reveal>
+        <p class="eyebrow">In the app</p>
+        <h2>From your bid to their doorstep.</h2>
+        <ul class="checks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Filter loads by vehicle, distance and load type.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Book at the posted price or submit your own bid.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Drive the route yourself or assign a company driver. Drivers see the route and delivery steps without prices.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Save a signature and photo as proof of delivery.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>See earnings and payout history in one place.</li>
+        </ul>
+      </div>
+      <div class="pair" data-reveal>
+        <div class="handset" data-parallax="-0.04"><div class="phone bid">
+          <div class="display">
+            <div class="status" aria-hidden="true">
+              <span>9:41</span><i></i>
+              <svg viewBox="0 0 59 14" fill="currentColor">
+                <path d="M0 9h3v4H0zm4.6-3h3v7h-3zm4.6-3h3v10h-3zm4.6-2.5h3V13h-3zM21 5q8-8 16 0l-1.8 1.8q-6.2-6.2-12.4 0zM24 8q5-5 10 0l-1.8 1.8q-3.2-3.2-6.4 0zM27 11q2-2 4 0l-2 2z"/>
+                <rect x="40" y="2" width="16" height="10" rx="2.5" fill="none" stroke="currentColor"/>
+                <rect x="41.5" y="3.5" width="13" height="7" rx="1.6"/><path d="M57 5q3 2 0 4Z"/>
+              </svg>
+            </div>
+            <img src="/assets/screens/bid.jpg" alt="Place a bid for a freight job in Uvigo Driver" loading="lazy" width="560" height="953">
+            <div class="home-bar" aria-hidden="true"></div>
+          </div>
+        </div></div>
+        <div class="handset" data-parallax="0.038"><div class="phone driver">
+          <div class="display">
+            <div class="status" aria-hidden="true">
+              <span>9:41</span><i></i>
+              <svg viewBox="0 0 59 14" fill="currentColor">
+                <path d="M0 9h3v4H0zm4.6-3h3v7h-3zm4.6-3h3v10h-3zm4.6-2.5h3V13h-3zM21 5q8-8 16 0l-1.8 1.8q-6.2-6.2-12.4 0zM24 8q5-5 10 0l-1.8 1.8q-3.2-3.2-6.4 0zM27 11q2-2 4 0l-2 2z"/>
+                <rect x="40" y="2" width="16" height="10" rx="2.5" fill="none" stroke="currentColor"/>
+                <rect x="41.5" y="3.5" width="13" height="7" rx="1.6"/><path d="M57 5q3 2 0 4Z"/>
+              </svg>
+            </div>
+            <img src="/assets/screens/driver.jpg" alt="A company driver’s assigned jobs and routes without prices" loading="lazy" width="560" height="953">
+            <div class="home-bar" aria-hidden="true"></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="roles">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow">Who it’s for</p>
+        <h2>Three ways to drive.</h2>
+        <p class="lead">Choose your role at sign-up. Company drivers join with an invite code from their owner.</p>
+      </div>
+      <div class="grid">
+        <article class="card role" data-reveal><div class="ill"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></div><span class="tag">Owner-operator</span><h3>You and your truck</h3><p>Register with your USDOT and EIN, bid on loads and take them yourself.</p></article>
+        <article class="card role" data-reveal><div class="ill"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><span class="tag">Fleet owner</span><h3>Your company</h3><p>Win loads, invite your drivers and assign each job. Payouts go to the company account.</p></article>
+        <article class="card role" data-reveal><div class="ill"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div><span class="tag">Company driver</span><h3>Just drive</h3><p>See only your assigned jobs, the route and the delivery steps. No prices, no paperwork.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="requirements">
+    <div class="wrap split">
+      <div data-reveal>
+        <p class="eyebrow">Requirements</p>
+        <h2>Before your first bid.</h2>
+        <p class="lead">We review your company documents. To receive payouts, set up a Stripe account in the app in a few minutes.</p>
+      </div>
+      <div class="requirements">
+        <div class="card req" data-reveal><div class="ill b"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></div><div><h3>USDOT number</h3><p>For the company or owner-operator account.</p></div></div>
+        <div class="card req" data-reveal><div class="ill c"><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg></div><div><h3>EIN</h3><p>Your federal employer identification number.</p></div></div>
+        <div class="card req" data-reveal><div class="ill a"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div><div><h3>Certificate of insurance</h3><p>Upload your current COI. We remind you before it expires.</p></div></div>
+        <div class="card req" data-reveal><div class="ill b"><svg class="icon" aria-hidden="true"><use href="#i-sofa"/></svg></div><div><h3>MA DPU license, for moving jobs</h3><p>Furniture and household moves are offered only after your Massachusetts DPU household-goods license is uploaded and reviewed. Parcels and pallets don’t need it.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="eyebrow">Getting started</p>
+        <h2>From sign-up to first payout.</h2>
+      </div>
+      <div class="timeline" data-reveal>
+        <div class="tl"><div class="o"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div><h3>Sign up</h3><p>Email code, your role and your company details.</p></div>
+        <div class="tl"><div class="o"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Get reviewed</h3><p>Upload USDOT, EIN and COI. We review them.</p></div>
+        <div class="tl"><div class="o"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></div><h3>Take loads</h3><p>Accept a posted price or send your offer.</p></div>
+        <div class="tl"><div class="o"><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg></div><h3>Get paid</h3><p>After the delivery is confirmed, via Stripe.</p></div>
+      </div>
+      <div class="offer dark" data-reveal>
+        <span>8%</span>
         <div>
-          <p class="kicker" data-reveal>In the app</p>
-          <h2 data-reveal>Everything a small fleet needs. Nothing it doesn’t.</h2>
-          <ul class="checks">
-            <li data-reveal>A load board filtered by vehicle, distance and load type</li>
-            <li data-reveal>Book-now loads at a posted price, or send your own number</li>
-            <li data-reveal>Assign each job to yourself or to one of your drivers</li>
-            <li data-reveal>Signature and photo proof of delivery at drop-off</li>
-            <li data-reveal>Earnings and payout history in one place</li>
-          </ul>
+          <h3>Founding Carrier offer</h3>
+          <p>Carriers who join while we launch in Massachusetts pay 8% commission instead of 12% for their first 3 months. Terms are confirmed when your account is approved.</p>
         </div>
+        <a class="btn btn-primary" href="/driver/">Join now<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-    </section>
-  </div>
-
-  <!-- ROLES -->
-  <section id="roles">
-    <div class="wrap">
-      <p class="kicker center" data-reveal>Who it’s for</p>
-      <h2 class="center" data-reveal>One app, three ways to drive.</h2>
-      <p class="sub center" data-reveal>Choose your role when you sign up. Company drivers join with an invite code from their owner.</p>
-      <div class="grid3">
-        <article class="card role" data-reveal><span class="shine"></span><span class="tag">Owner-operator</span><h3>You and your truck</h3><p>Register with your USDOT and EIN, bid on loads and take them yourself.</p></article>
-        <article class="card role" data-reveal><span class="shine"></span><span class="tag">Fleet owner</span><h3>Your company</h3><p>Win loads, invite your drivers and assign each job. Payouts go to the company account.</p></article>
-        <article class="card role" data-reveal><span class="shine"></span><span class="tag">Company driver</span><h3>Just drive</h3><p>See only your assigned jobs, the route and the delivery steps. No prices, no paperwork.</p><img src="/assets/screens/driver.jpg" alt="Company driver screen with assigned jobs and no prices" loading="lazy" width="560" height="953"></article>
+    </div>
+  </section>
+  <section id="faq" class="section">
+    <div class="wrap split">
+      <div data-reveal>
+        <p class="eyebrow">FAQ</p>
+        <h2>Carrier questions</h2>
+      </div>
+      <div class="faq" data-reveal>
+        <details><summary>How much does Uvigo take?</summary><p>The standard commission is 12% of the job price, shown on every load before you accept. Customers pay no extra fee.</p></details>
+        <details><summary>When do I get paid?</summary><p>The customer’s payment is held when they book. It is released to your Stripe account after the delivery is confirmed, or automatically 24 hours after drop-off. Bank timing then follows Stripe’s payout schedule.</p></details>
+        <details><summary>What if the customer cancels late?</summary><p>If a customer cancels within 2 hours of pickup or after you are on the way, a cancellation fee of 20% (minimum $25) is charged. You receive that fee minus the commission.</p></details>
+        <details><summary>What if I need to cancel?</summary><p>The customer is refunded in full and the load goes back to the board. Late cancellations are recorded on your account; repeated ones can pause bidding until support reviews it.</p></details>
+        <details><summary>Can my drivers see prices?</summary><p>No. Company drivers only see the jobs you assign them, the route and the delivery steps.</p></details>
+        <details><summary>Do I need a DPU license?</summary><p>Only for furniture and household moving jobs. Parcel and pallet loads don’t require it.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- REQUIREMENTS -->
-  <section id="requirements" class="tint">
-    <div class="wrap">
-      <p class="kicker center" data-reveal>Requirements</p>
-      <h2 class="center" data-reveal>What we review before your first bid.</h2>
-      <div class="grid2" style="margin-top:40px">
-        <div class="card req" data-reveal><div class="ill b"><svg><use href="#i-truck"/></svg></div><div><h3>USDOT number</h3><p>For the company or owner-operator account.</p></div></div>
-        <div class="card req" data-reveal><div class="ill c"><svg><use href="#i-bank"/></svg></div><div><h3>EIN</h3><p>Your federal employer identification number.</p></div></div>
-        <div class="card req" data-reveal><div class="ill a"><svg><use href="#i-shield"/></svg></div><div><h3>Certificate of insurance</h3><p>Upload your current COI. We remind you before it expires.</p></div></div>
-        <div class="card req" data-reveal><div class="ill b"><svg><use href="#i-sofa"/></svg></div><div><h3>MA DPU license, for moving jobs</h3><p>Furniture and household moves are offered only after your Massachusetts DPU household-goods license is uploaded and reviewed. Parcels and pallets don’t need it.</p></div></div>
-      </div>
-      <p class="center note-line" data-reveal>Payouts need a Stripe account. You set it up inside the app in a few minutes.</p>
-    </div>
-  </section>
-
-  <!-- STEPS -->
-  <section>
-    <div class="wrap">
-      <h2 class="center" data-reveal>From sign-up to first payout.</h2>
-      <div class="timeline" data-draw style="margin-top:48px">
-        <div class="bar"></div>
-        <div class="tl" data-reveal><div class="o"><svg><use href="#i-check"/></svg></div><h3>Sign up</h3><p>Email code, your role and your company details.</p></div>
-        <div class="tl" data-reveal><div class="o"><svg><use href="#i-shield"/></svg></div><h3>Get reviewed</h3><p>Upload USDOT, EIN and COI. We review them.</p></div>
-        <div class="tl" data-reveal><div class="o"><svg><use href="#i-truck"/></svg></div><h3>Take loads</h3><p>Accept a posted price or send your offer.</p></div>
-        <div class="tl" data-reveal><div class="o"><svg><use href="#i-bank"/></svg></div><h3>Get paid</h3><p>After the delivery is confirmed, via Stripe.</p></div>
+  <section class="final dark">
+    <div class="wrap" data-reveal>
+      <h2>Ready for your first load?</h2>
+      <p>Join Uvigo Driver for free. You pay commission only on jobs you complete.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/driver/">Start sign-up<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn secondary" href="/">I need to ship something</a>
       </div>
     </div>
   </section>
-
-  <!-- OFFER -->
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="offer" data-reveal="scale">
-        <div class="big">8%</div>
-        <div><h3>Founding Carrier offer</h3><p>Carriers who join while we launch in Massachusetts pay 8% commission instead of 12% for their first 3 months. Terms are confirmed when your account is approved.</p></div>
-        <a class="btn btn-green" href="/driver/">Join now</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="tint">
-    <div class="wrap">
-      <h2 class="center" data-reveal>Carrier questions</h2>
-      <div class="faq">
-        <details data-reveal><summary>How much does Uvigo take?</summary><p>The standard commission is 12% of the job price, shown on every load before you accept. Customers pay no extra fee.</p></details>
-        <details data-reveal><summary>When do I get paid?</summary><p>The customer’s payment is held when they book. It is released to your Stripe account after the delivery is confirmed, or automatically 24 hours after drop-off. Bank timing then follows Stripe’s payout schedule.</p></details>
-        <details data-reveal><summary>What if the customer cancels late?</summary><p>If a customer cancels within 2 hours of pickup or after you are on the way, a cancellation fee of 20% (minimum $25) is charged. You receive that fee minus the commission.</p></details>
-        <details data-reveal><summary>What if I need to cancel?</summary><p>The customer is refunded in full and the load goes back to the board. Late cancellations are recorded on your account; repeated ones can pause bidding until support reviews it.</p></details>
-        <details data-reveal><summary>Can my drivers see prices?</summary><p>No. Company drivers only see the jobs you assign them, the route and the delivery steps.</p></details>
-        <details data-reveal><summary>Do I need a DPU license?</summary><p>Only for furniture and household moving jobs. Parcel and pallet loads don’t require it.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <div class="dark">
-    <div class="grid-bg"></div>
-    <div class="glow g1" data-parallax="0.18"></div>
-    <section class="final">
-      <div class="wrap" style="position:relative;z-index:2">
-        <h2 data-reveal>Ready to take your first load?</h2>
-        <p class="lead" data-reveal style="margin-left:auto;margin-right:auto">Sign up in Uvigo Driver. It’s free, and you only pay commission on jobs you complete.</p>
-        <div class="cta-row" data-reveal style="justify-content:center">
-          <a class="btn btn-green" href="/driver/">Start sign-up <svg><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-outline-dark" href="/">I need to ship something</a>
-        </div>
-      </div>
-    </section>
-  </div>
 </main>
+
+<dialog class="viewer" aria-label="App screenshot">
+  <button type="button" class="close">Close</button>
+  <div class="preview"></div>
+</dialog>
 
 <footer>
   <div class="wrap">
