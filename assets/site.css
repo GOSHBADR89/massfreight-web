@@ -272,7 +272,9 @@ a {
               linear-gradient(transparent 41%, #60636d 41% 75%, transparent 75%) right/3px 100% no-repeat;
 }
 .display { overflow: hidden; background: #f8fafc; border-radius: 13.8% / 7%; position: relative }
-.display img { width: 100%; aspect-ratio: 560 / 953 }
+.display img { display: block; width: 100%; height: auto; aspect-ratio: 560 / 953; background: #f8fafc }
+.device { flex: none }
+.device .phone, .device .display { min-height: 1px }
 .status {
   height: 12.9cqw;
   color: #090b13;
@@ -563,9 +565,9 @@ a {
 }
 #price::-webkit-inner-spin-button, #price::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0 }
 .slider { position: relative; margin-top: .75rem }
-.track, .track::before { position: absolute; border-radius: 20px; background: #e5eaee; pointer-events: none }
-.track { height: 8px; inset: calc(50% - 4px) 0 auto }
-.track::before { content: ""; inset: 0; background: var(--emerald); transform: scaleX(var(--fill, .162)); transform-origin: left }
+.slider .track, .slider .track::before { position: absolute; border-radius: 20px; background: #e5eaee; pointer-events: none }
+.slider .track { height: 8px; inset: calc(50% - 4px) 0 auto }
+.slider .track::before { content: ""; inset: 0; background: var(--emerald); transform: scaleX(var(--fill, .162)); transform-origin: left }
 #range { width: 100%; display: block; position: relative; appearance: none; -webkit-appearance: none; margin: 0; padding: 0; height: 48px; cursor: pointer; background: transparent; touch-action: pan-y }
 #range::-webkit-slider-runnable-track { height: 8px; background: transparent }
 #range::-moz-range-track { height: 8px; background: transparent }
