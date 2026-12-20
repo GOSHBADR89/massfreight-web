@@ -132116,7 +132116,7 @@ $S:2}
 A.aEz.prototype={
 $0(){var s=$.bCm(),r=this.a.e,q=r.d
 q=q.length===0?"Hi":"Hi "+B.b.gae(q.split(" "))
-return s.kL(new A.aTF(q+", join our company on Uvigo Driver to receive your loads.\nOpen: "+A.cg("https://links.massfreight.example",0,null).zv("/join/"+r.b).gnj()+"\nor enter code "+r.gagO()+" in the app.","Join our company on Uvigo Driver"))},
+return s.kL(new A.aTF(q+", join our company on Uvigo Driver to receive your loads.\nOpen: "+A.cg("https://uvigo.one",0,null).zv("/join/"+r.b).gnj()+"\nor enter code "+r.gagO()+" in the app.","Join our company on Uvigo Driver"))},
 $S:0}
 A.x3.prototype={
 dn(a,b){return A.mM(b.bA($.IQ(),t.YI),new A.atT(this),new A.atU(b),new A.atV(),!0,!1,t.DF,t.l7)}}
@@ -133352,7 +133352,7 @@ if(p==null)A.Z(B.wj)
 s=p!==a?2:3
 break
 case 2:A.bNB(a)
-A.bNA("merchant.com.uvigo.app")
+A.bNA("merchant.one.uvigo.app")
 s=4
 return A.m(q.ab1(),$async$I_)
 case 4:case 3:return A.q(null,r)}})

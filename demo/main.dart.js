@@ -129280,7 +129280,7 @@ $S:2}
 A.aCp.prototype={
 $0(){var s=$.bx7(),r=this.a.e,q=r.d
 q=q.length===0?"Hi":"Hi "+B.b.gag(q.split(" "))
-return s.kA(new A.aPt(q+", join our company on Uvigo Driver to receive your loads.\nOpen: "+A.cL("https://links.massfreight.example",0,null).yS("/join/"+r.b).gqZ()+"\nor enter code "+r.gaex()+" in the app.","Join our company on Uvigo Driver"))},
+return s.kA(new A.aPt(q+", join our company on Uvigo Driver to receive your loads.\nOpen: "+A.cL("https://uvigo.one",0,null).yS("/join/"+r.b).gqZ()+"\nor enter code "+r.gaex()+" in the app.","Join our company on Uvigo Driver"))},
 $S:0}
 A.rV.prototype={
 dj(a,b){return A.md(b.bz($.Hu(),t.YI),new A.asa(this),new A.asb(b),new A.asc(),!0,!1,t.DF,t.l7)}}
@@ -130569,7 +130569,7 @@ if(p==null)A.Z(B.vV)
 s=p!==a?2:3
 break
 case 2:A.bHu(a)
-A.bHt("merchant.com.uvigo.app")
+A.bHt("merchant.one.uvigo.app")
 s=4
 return A.w(q.a8Q(),$async$GK)
 case 4:case 3:return A.t(null,r)}})
