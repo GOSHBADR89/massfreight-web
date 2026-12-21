@@ -1,11 +1,11 @@
 {
-    "name": "Uvigo Driver",
-    "short_name": "Uvigo Driver",
+    "name": "Uvigo",
+    "short_name": "Uvigo",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#059669",
-    "theme_color": "#059669",
-    "description": "Haul loads across Massachusetts and get paid.",
+    "background_color": "#0F172A",
+    "theme_color": "#0F172A",
+    "description": "Ship anything across Massachusetts.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
